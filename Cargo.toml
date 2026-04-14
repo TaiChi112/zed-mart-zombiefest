@@ -11,5 +11,5 @@ opt-level = 1
 [dependencies]
 bevy = "0.13"
 bevy_renet = "0.0.11"
-rand = "0.8.5"
+rand = "0.9.3"
 rand_distr = "0.4.3"
